@@ -1,0 +1,182 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Atelier Bella · Salón de belleza en San Salvador</title>
+<meta name="description" content="Cabello, color, uñas y cuidado facial con atención personalizada. Reserva tu cita en minutos.">
+<meta property="og:title" content="Atelier Bella · Salón de belleza">
+<meta property="og:description" content="Reserva tu cita en minutos.">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,400;9..144,500&family=Inter:wght@400;500;600&display=swap">
+<script type="application/ld+json">{"@context":"https://schema.org","@type":"BeautySalon","name":"Atelier Bella","address":{"@type":"PostalAddress","addressLocality":"San Salvador","addressCountry":"SV"}}</script>
+<style>
+:root{--bg:#f7f2ec;--surface:#fffdfa;--ink:#2a1f24;--muted:#6e5f64;--line:#e6dbd0;--accent:#a8503f;--accent-ink:#fff;--deep:#2a1f24;--deep-ink:#f7f2ec;--r:14px;
+box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px);color-scheme:light}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]){--bg:#171216;--surface:#201a1f;--ink:#f3ebe4;--muted:#b3a5ab;--line:#352c32;--accent:#d9806c;--accent-ink:#1a0f12;--deep:#0f0b0e;--deep-ink:#f3ebe4;color-scheme:dark}}
+:root[data-theme="dark"]{--bg:#171216;--surface:#201a1f;--ink:#f3ebe4;--muted:#b3a5ab;--line:#352c32;--accent:#d9806c;--accent-ink:#1a0f12;--deep:#0f0b0e;--deep-ink:#f3ebe4;color-scheme:dark}
+*,*::before,*::after{box-sizing:border-box}
+html{scroll-behavior:smooth;scroll-padding-top:calc(72px + env(safe-area-inset-top,0px));height:100%}
+body{margin:0;background:var(--bg);color:var(--ink);font:400 1rem/1.6 Inter,system-ui,sans-serif;-webkit-font-smoothing:antialiased}
+h1,h2,h3{font-family:Fraunces,Georgia,serif;font-weight:400;line-height:1.08;margin:0;letter-spacing:-.01em}
+h1{font-size:clamp(2.4rem,8vw,4.8rem)}h2{font-size:clamp(1.8rem,5vw,3rem)}h3{font-size:1.35rem}
+p{margin:0}a{color:inherit}
+.wrap{width:min(1120px,100% - 2.5rem);margin-inline:auto}
+section{padding:clamp(3.5rem,9vw,7rem) 0}
+.eyebrow{font-size:.78rem;letter-spacing:.16em;text-transform:uppercase;color:var(--accent);font-weight:600;margin-bottom:1rem}
+.btn{display:inline-flex;align-items:center;justify-content:center;min-height:48px;padding:0 1.6rem;border-radius:999px;border:1px solid var(--ink);background:none;color:var(--ink);font:600 .95rem Inter,sans-serif;text-decoration:none;cursor:pointer;transition:transform .2s,background .2s,color .2s}
+.btn:hover{transform:translateY(-2px)}
+.btn.primary{background:var(--accent);border-color:var(--accent);color:var(--accent-ink)}
+:focus-visible{outline:3px solid var(--accent);outline-offset:3px}
+header{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 88%,transparent);backdrop-filter:blur(12px);border-bottom:1px solid var(--line);padding-top:env(safe-area-inset-top,0px)}
+.nav{display:flex;align-items:center;justify-content:space-between;height:68px}
+.logo{font:500 1.35rem Fraunces,serif;text-decoration:none}
+.logo span{color:var(--accent)}
+nav ul{display:flex;gap:2rem;list-style:none;margin:0;padding:0}
+nav a{text-decoration:none;font-size:.92rem;color:var(--muted)}nav a:hover{color:var(--ink)}
+.burger{display:none;width:48px;height:48px;border:0;background:none;color:var(--ink);cursor:pointer}
+.hero{display:grid;gap:3rem;align-items:center;padding-top:clamp(2.5rem,6vw,5rem)}
+.hero p.lead{font-size:1.15rem;color:var(--muted);max-width:46ch;margin:1.5rem 0 2rem}
+.cta{display:flex;flex-wrap:wrap;gap:.8rem}
+.art{aspect-ratio:4/5;border-radius:200px 200px var(--r) var(--r);background:linear-gradient(160deg,#e8c9b8,#c97c68 55%,#6d2f3a);position:relative;overflow:hidden;width:100%;max-width:440px;justify-self:center}
+.art svg{position:absolute;inset:0;width:100%;height:100%}
+.facts{display:flex;flex-wrap:wrap;gap:1.5rem 2.5rem;margin-top:2.5rem;color:var(--muted);font-size:.9rem}
+.facts b{display:block;color:var(--ink);font-weight:600}
+.head{display:flex;flex-wrap:wrap;justify-content:space-between;align-items:end;gap:1.5rem;margin-bottom:2.5rem}
+.tabs{display:flex;flex-wrap:wrap;gap:.5rem}
+.tab{min-height:44px;padding:0 1.1rem;border-radius:999px;border:1px solid var(--line);background:none;color:var(--ink);font:500 .9rem Inter,sans-serif;cursor:pointer}
+.tab[aria-pressed="true"]{background:var(--ink);color:var(--bg);border-color:var(--ink)}
+.grid{display:grid;gap:1px;background:var(--line);border:1px solid var(--line);border-radius:var(--r);overflow:hidden}
+.card{background:var(--surface);padding:1.6rem;display:flex;flex-direction:column;gap:.6rem;transition:background .25s}
+.card:hover{background:var(--bg)}
+.card small{color:var(--muted)}
+.card .link{margin-top:auto;padding-top:.8rem;color:var(--accent);font-weight:600;font-size:.9rem;background:none;border:0;text-align:left;cursor:pointer;min-height:44px;font-family:inherit}
+.dark{background:var(--deep);color:var(--deep-ink)}
+.steps{display:grid;gap:2rem;margin-top:2.5rem;counter-reset:s}
+.steps div{counter-increment:s;border-top:1px solid #ffffff33;padding-top:1.2rem}
+.steps div::before{content:"0" counter(s);font:400 2rem Fraunces,serif;color:#e8a898}
+.steps p{opacity:.75;margin-top:.5rem}
+.book{display:grid;gap:2.5rem}
+form{display:grid;gap:1.1rem;background:var(--surface);border:1px solid var(--line);border-radius:var(--r);padding:1.6rem}
+label{display:grid;gap:.4rem;font-size:.88rem;font-weight:500}
+input,select,textarea{width:100%;min-height:48px;padding:.7rem .9rem;border:1px solid var(--line);border-radius:10px;background:var(--bg);color:var(--ink);font:400 1rem Inter,sans-serif}
+.row{display:grid;gap:1.1rem}
+.err{color:#c0392b;font-size:.8rem;min-height:1em}
+[aria-invalid="true"]{border-color:#c0392b}
+details{border-bottom:1px solid var(--line);padding:1.1rem 0}
+summary{cursor:pointer;font-weight:500;list-style:none;display:flex;justify-content:space-between;gap:1rem;min-height:44px;align-items:center}
+summary::after{content:"+";font-size:1.4rem;color:var(--accent);transition:transform .2s}
+details[open] summary::after{transform:rotate(45deg)}
+details p{color:var(--muted);padding-top:.5rem;max-width:62ch}
+footer{border-top:1px solid var(--line);padding:2.5rem 0;color:var(--muted);font-size:.88rem}
+footer .wrap{display:flex;flex-wrap:wrap;justify-content:space-between;gap:1rem}
+.reveal{opacity:0;transform:translateY(16px);transition:opacity .7s,transform .7s}
+.reveal.in{opacity:1;transform:none}
+@media (min-width:700px){.grid{grid-template-columns:repeat(2,1fr)}.steps{grid-template-columns:repeat(4,1fr)}.row{grid-template-columns:1fr 1fr}}
+@media (min-width:960px){.hero{grid-template-columns:1.2fr .8fr}.grid{grid-template-columns:repeat(3,1fr)}.book{grid-template-columns:.8fr 1.2fr;align-items:start}}
+@media (max-width:759px){
+.burger{display:block}
+nav ul{position:absolute;top:100%;left:0;right:0;flex-direction:column;gap:0;background:var(--bg);border-bottom:1px solid var(--line);padding:.5rem 1.25rem 1rem;display:none}
+nav ul.open{display:flex}nav li a{display:flex;min-height:48px;align-items:center;font-size:1.05rem}
+.cta .btn{flex:1 1 100%}}
+@media (prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important;scroll-behavior:auto!important}.reveal{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<header><div class="wrap nav">
+<a class="logo" href="#inicio">Atelier <span>Bella</span></a>
+<nav aria-label="Principal"><ul id="menu">
+<li><a href="#servicios">Servicios</a></li><li><a href="#proceso">Proceso</a></li><li><a href="#reservar">Reservar</a></li><li><a href="#faq">Preguntas</a></li>
+</ul></nav>
+<button class="burger" id="burger" aria-label="Abrir menú" aria-expanded="false" aria-controls="menu"><svg width="24" height="24" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"><path d="M4 8h16M4 16h16"/></svg></button>
+</div></header>
+
+<main>
+<section class="hero wrap" id="inicio">
+<div>
+<p class="eyebrow">Salón de belleza · San Salvador</p>
+<h1>Un look pensado para ti, no para la tendencia.</h1>
+<p class="lead">Cabello, color, uñas y cuidado facial con diagnóstico previo y atención personalizada. Reserva en menos de un minuto.</p>
+<div class="cta"><a class="btn primary" href="#reservar">Reservar cita</a><a class="btn" href="#servicios">Ver servicios</a></div>
+<div class="facts"><div><b>Diagnóstico</b>antes de cada servicio</div><div><b>Reserva directa</b>por WhatsApp</div><div><b>Citas</b>con hora confirmada</div></div>
+</div>
+<div class="art" role="img" aria-label="Ilustración abstracta de una silueta femenina de perfil">
+<svg viewBox="0 0 400 500" preserveAspectRatio="xMidYMid slice"><circle cx="270" cy="150" r="90" fill="#fff" opacity=".14"/><path d="M120 500c0-90 30-150 80-170 20-8 30-30 24-52-30-20-40-70-18-110 24-44 90-50 120-10 20 30 14 70-8 96 16 20 10 50-14 62-30 14-30 70-30 184z" fill="#2a1f24" opacity=".82"/><path d="M150 140c10-50 70-70 110-40" stroke="#f7f2ec" stroke-width="2" fill="none" opacity=".5"/></svg>
+</div>
+</section>
+
+<section id="servicios"><div class="wrap">
+<div class="head"><div><p class="eyebrow">Servicios</p><h2>Cuidado completo,<br>un solo lugar.</h2></div>
+<div class="tabs" id="tabs" role="group" aria-label="Filtrar servicios"></div></div>
+<div class="grid" id="grid"></div>
+<p style="margin-top:1rem;color:var(--muted);font-size:.85rem">Servicios y duraciones de demostración; reemplázalos por los reales. Precios a confirmar al reservar.</p>
+</div></section>
+
+<section class="dark" id="proceso"><div class="wrap">
+<p class="eyebrow" style="color:#e8a898">Cómo trabajamos</p><h2>Cuatro pasos, sin sorpresas.</h2>
+<div class="steps">
+<div><h3>Reservas</h3><p>Eliges servicio, fecha y hora.</p></div>
+<div><h3>Confirmamos</h3><p>Te respondemos por WhatsApp.</p></div>
+<div><h3>Diagnóstico</h3><p>Evaluamos y acordamos el resultado.</p></div>
+<div><h3>Servicio</h3><p>Aplicamos lo acordado, con tiempos claros.</p></div>
+</div></div></section>
+
+<section id="reservar"><div class="wrap book">
+<div><p class="eyebrow">Reservar</p><h2>Tu cita, en un mensaje.</h2>
+<p style="color:var(--muted);margin-top:1.2rem;max-width:38ch">Completa el formulario y se abrirá WhatsApp con tu solicitud lista para enviar. Te confirmamos disponibilidad.</p></div>
+<form id="form" novalidate>
+<div class="row"><label>Nombre<input id="nombre" autocomplete="name" required><span class="err"></span></label>
+<label>Teléfono<input id="tel" type="tel" autocomplete="tel" inputmode="tel" required><span class="err"></span></label></div>
+<label>Servicio<select id="serv" required></select><span class="err"></span></label>
+<div class="row"><label>Fecha<input id="fecha" type="date" required><span class="err"></span></label>
+<label>Hora<select id="hora" required><option value="">Elegir</option></select><span class="err"></span></label></div>
+<label>Notas (opcional)<textarea id="nota" rows="3"></textarea></label>
+<button class="btn primary" type="submit">Enviar por WhatsApp</button>
+</form></div></section>
+
+<section id="faq"><div class="wrap" style="max-width:760px">
+<p class="eyebrow">Preguntas</p><h2 style="margin-bottom:1.5rem">Lo que más nos preguntan.</h2>
+<details><summary>¿Cómo confirmo mi cita?</summary><p>Al enviar el formulario te respondemos por WhatsApp con la disponibilidad real.</p></details>
+<details><summary>¿Puedo cambiar o cancelar?</summary><p>Sí. Avísanos con anticipación por el mismo chat para reprogramar.</p></details>
+<details><summary>¿Cuánto cuesta cada servicio?</summary><p>Depende del largo, técnica y producto. Te damos el precio claro antes de empezar.</p></details>
+</div></section>
+</main>
+
+<footer><div class="wrap"><span>© 2026 Atelier Bella</span><span>San Salvador, El Salvador</span><a href="#inicio">Volver arriba ↑</a></div></footer>
+
+<script>
+/* CONFIGURA AQUÍ: número real de WhatsApp (código de país + número, sin + ni espacios) */
+const WA_NUMBER="50300000000";
+const S=[
+{c:"Cabello",n:"Corte y estilo",d:"45–60 min",t:"Corte personalizado según tu rostro y rutina."},
+{c:"Cabello",n:"Color y mechas",d:"2–4 h",t:"Diagnóstico previo y color a medida."},
+{c:"Cabello",n:"Tratamiento capilar",d:"60 min",t:"Hidratación y reparación profunda."},
+{c:"Uñas",n:"Manicure",d:"45 min",t:"Cuidado de manos y esmaltado."},
+{c:"Uñas",n:"Pedicure",d:"60 min",t:"Cuidado de pies y esmaltado."},
+{c:"Rostro",n:"Limpieza facial",d:"60 min",t:"Limpieza profunda según tu tipo de piel."}];
+const cats=["Todos",...new Set(S.map(s=>s.c))];
+const $=id=>document.getElementById(id);
+let cur="Todos";
+function render(){
+$("grid").innerHTML=S.filter(s=>cur==="Todos"||s.c===cur).map(s=>`<article class="card"><small>${s.c} · ${s.d}</small><h3>${s.n}</h3><p style="color:var(--muted)">${s.t}</p><button class="link" data-s="${s.n}">Reservar este servicio →</button></article>`).join("");
+$("tabs").innerHTML=cats.map(c=>`<button class="tab" aria-pressed="${c===cur}" data-c="${c}">${c}</button>`).join("");}
+$("tabs").onclick=e=>{const b=e.target.closest("[data-c]");if(b){cur=b.dataset.c;render();}};
+$("grid").onclick=e=>{const b=e.target.closest("[data-s]");if(b){$("serv").value=b.dataset.s;$("reservar").scrollIntoView();$("nombre").focus({preventScroll:true});}};
+$("serv").innerHTML='<option value="">Elegir</option>'+S.map(s=>`<option>${s.n}</option>`).join("");
+for(let h=9;h<=17;h++)$("hora").insertAdjacentHTML("beforeend",`<option>${h}:00</option>`);
+const today=new Date(),iso=new Date(today.getTime()-today.getTimezoneOffset()*6e4).toISOString().slice(0,10);
+$("fecha").min=iso;
+$("burger").onclick=()=>{const o=$("menu").classList.toggle("open");$("burger").setAttribute("aria-expanded",o);};
+$("menu").onclick=e=>{if(e.target.tagName==="A"){$("menu").classList.remove("open");$("burger").setAttribute("aria-expanded","false");}};
+const rules={nombre:v=>v.trim().length>=2||"Escribe tu nombre.",tel:v=>/^[+\d][\d\s-]{6,}$/.test(v.trim())||"Teléfono no válido.",serv:v=>!!v||"Elige un servicio.",fecha:v=>(v&&v>=iso)||"Elige una fecha válida.",hora:v=>!!v||"Elige una hora."};
+$("form").onsubmit=e=>{e.preventDefault();let ok=true;
+for(const k in rules){const el=$(k),r=rules[k](el.value),bad=r!==true;el.setAttribute("aria-invalid",bad);el.parentElement.querySelector(".err").textContent=bad?r:"";if(bad&&ok){ok=false;el.focus();}}
+if(!ok)return;
+const m=`Hola, quiero reservar:\n• Nombre: ${$("nombre").value.trim()}\n• Teléfono: ${$("tel").value.trim()}\n• Servicio: ${$("serv").value}\n• Fecha: ${$("fecha").value} a las ${$("hora").value}${$("nota").value.trim()?"\n• Notas: "+$("nota").value.trim():""}`;
+window.open(`https://wa.me/${WA_NUMBER}?text=${encodeURIComponent(m)}`,"_blank","noopener");};
+if("IntersectionObserver" in window){const io=new IntersectionObserver(es=>es.forEach(x=>{if(x.isIntersecting){x.target.classList.add("in");io.unobserve(x.target);}}),{threshold:.12});
+document.querySelectorAll("section .wrap>*, .hero>*").forEach(el=>{el.classList.add("reveal");io.observe(el);});}
+render();
+</script>
+</body>
+</html>
